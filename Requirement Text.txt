@@ -1,0 +1,120 @@
+# 📚 Book Recommendation System
+
+A Book Recommendation System built using Collaborative Filtering that recommends similar books based on user interest and also displays the Top 50 Popular Books.  
+The application is developed using Streamlit for an interactive web interface.
+
+---
+
+## 🚀 Features
+
+- Recommend similar books based on selected book
+- Display Top 50 popular books
+- Collaborative Filtering using cosine similarity
+- Fast performance using pre-trained pickle files
+- View datasets used in the model
+- Interactive Streamlit UI
+
+---
+
+## 🛠️ Tech Stack
+
+- Python
+- Pandas
+- NumPy
+- Scikit-learn
+- Streamlit
+- Pickle
+
+---
+
+## 📁 Project Structure
+
+Book-Recommendation-System/
+│
+├── app.py
+├── popular.pkl
+├── books.pkl
+├── pt.pkl
+├── similarity_scores.pkl
+├── requirements.txt
+│
+└── Data/
+├── Books.csv
+├── Users.csv
+└── Ratings.csv
+
+yaml
+Copy code
+
+---
+
+## ⚙️ How the Recommendation Works
+
+1. User selects a book from the dropdown
+2. A pivot table (Books × Users) is used
+3. Cosine similarity is calculated between books
+4. Top 5 similar books are recommended
+5. Results are displayed instantly using saved pickle files
+
+---
+
+## ▶️ How to Run the Project
+
+✅ 2️⃣ How to get the DATA (Books, Users, Ratings)
+
+Your project uses the Book-Crossing Dataset 📚
+This is a public dataset, very commonly used in recommender systems.
+
+🔗 Dataset source (trusted & popular)
+
+👉 Kaggle – Book Recommendation Dataset
+
+Search on Kaggle:
+
+Book Recommendation Dataset
+
+
+You’ll get files:
+
+Books.csv
+
+Users.csv
+
+Ratings.csv
+
+💡 This is why it’s OK not to upload CSVs to GitHub — they are publicly available.
+
+🧠 What to write in README (IMPORTANT)
+
+Add this section (copy-paste):
+
+## 📊 Dataset Source
+
+This project uses the publicly available Book-Crossing Dataset.
+The dataset can be downloaded from Kaggle by searching for 
+"Book Recommendation Dataset".
+
+
+This makes your repo professional & transparent.
+
+✅ 3️⃣ How to REGENERATE .pkl files (later)
+
+Right now you are loading pickle files in app.py.
+
+Later, when someone wants to fully run it, they can:
+
+1️⃣ Download CSVs
+2️⃣ Run your training notebook (Recommender.ipynb)
+3️⃣ Generate:
+
+popular.pkl
+books.pkl
+pt.pkl
+similarity_scores.pkl
+
+
+# Install dependencies
+pip install -r requirements.txt
+
+# Run the Streamlit app
+streamlit run app.py
